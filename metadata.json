@@ -1,0 +1,8 @@
+
+{
+  "name": "Lumina & Shadow - Sensory Experience",
+  "description": "A high-end, scrollytelling experience for a luxury perfume brand featuring AI-driven scent matching.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
